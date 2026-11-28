@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+     font-family: Arial, sans-serif;
    
 }
 body{
@@ -25,6 +26,12 @@ h1{
     color: rgb(0, 0, 0);
     font-family: Arial, sans-serif;
     margin: 0 0 4rem 0;
+}
+.loading{
+
+padding:20px 0 0 0;
+font-size: 1.4rem;
+color: rgb(255, 241, 119);
 }
 .game-choice{
     display: flex;
@@ -62,7 +69,7 @@ img:hover{
     color: white;
     font-family: Arial, sans-serif;
     padding: 1rem 2rem;
-    background: #609160;
+    background: #7db3ff;
     border-radius: 2rem;
     display: flex;
     align-items: center;
